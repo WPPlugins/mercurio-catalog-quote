@@ -3,7 +3,7 @@
  * Plugin Name:       Mercurio Catalog & Quote for WooCommerce
  * Plugin URI:        https://wordpress.org/plugins/mercurio-catalog-quote/
  * Description:       Catalog mode for WooCommerce: hides add-to-cart and prices, closes cart and checkout, and adds a request-a-quote form to product pages.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.5
  * Requires PHP:      8.0
  * Requires Plugins:  woocommerce
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MCQUOTE_VERSION', '0.1.0' );
+define( 'MCQUOTE_VERSION', '0.1.1' );
 define( 'MCQUOTE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MCQUOTE_URL', plugin_dir_url( __FILE__ ) );
 
