@@ -1,0 +1,17 @@
+/* Mercurio Catalog & Quote. Loaded on every front-end page, so keep it short. */
+.mcquote-catalog .widget_shopping_cart,
+.mcquote-catalog .widget_shopping_cart_content,
+.mcquote-catalog .woocommerce-mini-cart,
+.mcquote-catalog .wc-block-mini-cart,
+.mcquote-catalog .cart-contents { display: none !important; }
+.mcquote-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+.mcquote-quote { margin: 1.25em 0; }
+.mcquote-quote__toggle { cursor: pointer; font-weight: 600; }
+.mcquote-quote__form { margin-top: .75em; max-width: 36em; }
+.mcquote-quote__form label { display: block; margin-top: .6em; }
+.mcquote-quote__form input[type="text"],
+.mcquote-quote__form input[type="email"],
+.mcquote-quote__form input[type="tel"],
+.mcquote-quote__form textarea { width: 100%; box-sizing: border-box; }
+.mcquote-notice { border-left: 3px solid currentColor; padding: .5em .75em; margin: .75em 0; }
+.mcquote-notice--error { color: #8a1f11; }
